@@ -6,6 +6,7 @@ import { WORKSTREAM_LABEL, type Workstream } from "@/lib/peculiar/types";
 import { isPostLaunch } from "@/lib/peculiar/status";
 import { usePeculiar, PECULIAR_STORAGE_KEY, saveAppliedUpdates } from "@/lib/peculiar/store";
 import { LifeHubBridge } from "@/components/life-hub-bridge";
+import { VentureSync } from "@/components/venture-sync";
 import { TaskDrawer } from "@/components/task-drawer";
 
 const NAV: { href: string; label: string; group: string }[] = [
@@ -76,6 +77,7 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <div className="min-h-screen bg-paper text-ink">
       <LifeHubBridge />
+      <VentureSync />
       <div className="flex min-h-screen">
         <aside className="sticky top-0 hidden h-screen w-64 shrink-0 flex-col bg-forest text-paper md:flex">
           <Brand />
